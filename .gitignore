@@ -20,7 +20,6 @@ pubspec.lock
 doc/api/
 
 # dotenv environment variables file
-.env*
 config.env*
 
 # Avoid committing generated Javascript files:
@@ -34,3 +33,4 @@ config.env*
 
 .flutter-plugins
 .flutter-plugins-dependencies
+config.bat
